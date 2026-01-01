@@ -1,0 +1,10 @@
+protrider/.ipynb_checkpoints/*
+**/*egg-info
+**/__pycache__
+**/.ipynb_checkpoints
+protrider-simulation/
+output/*
+logs/*
+.vscode/*
+**/.pytest_cache
+.venv/
